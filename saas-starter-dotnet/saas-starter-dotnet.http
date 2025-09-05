@@ -1,0 +1,6 @@
+@saas_starter_dotnet_HostAddress = http://localhost:5053
+
+GET {{saas_starter_dotnet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

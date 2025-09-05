@@ -1,0 +1,7 @@
+﻿services:
+  saas-starter-dotnet:
+    image: saas-starter-dotnet
+    build:
+      context: .
+      dockerfile: saas-starter-dotnet/Dockerfile
+
